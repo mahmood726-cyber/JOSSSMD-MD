@@ -3094,8 +3094,13 @@ server <- function(input, output, session) {
       originalText
     )
     
-    # Gemini API endpoint with your API key (ensure the key is valid)
-    gemini_url <- "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyAydG28jErd8P2JJ76nXtDVWk-OXcFXR6c"
+    # Gemini API endpoint; GEMINI_API_KEY must be set in the environment
+    api_key <- Sys.getenv("GEMINI_API_KEY", unset = "")
+    if (!nzchar(api_key)) {
+      showNotification("Set GEMINI_API_KEY before calling Gemini API.", type = "error")
+      return(NULL)
+    }
+    gemini_url <- paste0("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=", api_key)
     
     # Build the request body as required by the Gemini API
     body_payload <- list(

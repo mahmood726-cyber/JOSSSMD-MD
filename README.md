@@ -155,7 +155,7 @@ This project is licensed under the Apache License, Version 2.0 - see the [LICENS
 If you use this software in your research, please cite it as follows:
 
 
-> Ahmad M., Noori A., Homhuan P., Kour M. (2025). MetaAnalysisApp: An Interactive R Dashboard for Continuous Outcome Meta-Analysis. *Journal of Open Source Software*, [Volume]([Issue]), [ArticleNumber]. [https://doi.org/[JOSS_DOI]]()
+> Ahmad M., Noori A., Homhuan P., Kour M. (2025). MetaAnalysisApp: An Interactive R Dashboard for Continuous Outcome Meta-Analysis. GitHub repository: https://github.com/mahmood789/JOSSSMD-MD.
 
 
 
